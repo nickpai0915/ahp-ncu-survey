@@ -28,6 +28,7 @@ h3{font-size:17px;margin:22px 0 8px}
 p{margin:0 0 10px}
 .lead{max-width:66ch}
 .note{font-size:14px;color:var(--muted)}
+.topic{background:var(--blue-soft);color:var(--ink);font-weight:700;padding:2px 6px;border-radius:4px;border-left:3px solid var(--blue);-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .sign{font-size:15px;color:var(--muted);margin:6px 0 4px;line-height:1.5}
 .sign p{margin:0}
 .sign a{color:var(--blue);overflow-wrap:anywhere}
@@ -139,7 +140,9 @@ th,td{padding:6px}
 <body>
 <header class="wrap">
 <h1>消費端 SSD 產品關鍵價值之<br>AHP 專家問卷</h1>
-<p class="lead">敬愛的專家先進您好：感謝您撥冗填寫本問卷。本研究題目為「運用持續性創新與 AHP 層級分析法探索消費端 SSD 產品關鍵價值」，旨在從持續性創新的觀點探討消費端 SSD 產品的關鍵價值，並比較控制晶片供應商的內部人員（S 企業）與外部客戶，對這些價值的認知是否一致。研究結果將作為 S 企業調整資源配置與產品規劃的參考。</p>
+<p class="lead">敬愛的專家先進您好：</p>
+<p class="lead">感謝您撥冗填寫本問卷。本研究題目為<span class="topic">「運用持續性創新與 AHP 層級分析法探索消費端 SSD 產品關鍵價值」</span>。NAND Flash 及 SSD 相關產品之研發與市場導入，歷經多種儲存產品與技術世代的更迭，產品技術已逐漸成熟且競爭者之間的規格差距縮小後，僅依賴傳統技術指標，可能不足以完整反映客戶選擇產品時真正重視的價值，也較難作為產品差異化與市場定位的充分依據。在既有 SSD 技術持續演進的環境，及 NAND Flash 價格長期因消費端市場需求波動下，如何辨識新世代消費者與客戶真正重視的產品價值，並建立一套可供產品開發與市場決策使用的評估架構？</p>
+<p class="lead">本研究旨在從持續性創新的觀點探討消費端 SSD 產品的關鍵價值，並比較控制晶片供應商的內部人員（S 企業）與外部客戶，對這些價值的認知是否一致。研究結果將作為 S 企業調整資源配置與產品規劃的參考。</p>
 <p class="lead">問卷共 25 題成對比較，另有選填題與開放題，填答時間約 15 至 20 分鐘。每完成一組比較，本頁會即時檢查回答是否前後一致。本問卷採不記名方式，資料僅供學術研究使用，結果只以整體統計呈現，不會揭露個別受訪者或所屬公司。</p>
 <p class="lead">填答過程中若有任何疑問，歡迎與研究生聯繫。敬祝　商祺</p>
 <div class="sign"><p>國立中央大學 管理學院高階主管企管碩士班</p><p>指導教授：陳振明　博士</p><p>研究生：白欽全　敬上</p><p>E-mail：<a href="mailto:114e.nick.pai@emba.ncu.edu.tw">114e.nick.pai@emba.ncu.edu.tw</a></p><p>中華民國 115 年 12 月</p></div>
@@ -272,11 +275,11 @@ const CONS=[
 ['C2','整體 BOM 成本','Controller Solution 對 NAND、DRAM、PMIC、PCB 及其他零組件配置所產生之整體 BOM 成本影響'],
 ['C3','開發與生命週期成本','包含開發、驗證、重新認證、問題處理及產品生命週期維護等衍生成本']]},
 {k:'T',name:'技術 Technology',def:'控制晶片方案的規格設計彈性、相容性與互通性，以及客製化與擴充能力',subs:[
-['T1','規格設計彈性','依照產品需求可調整不同工作負載下對於效能或功耗、能源效率，兼顧延遲、反應速度、能源效率、溫度控制等對產品使用體驗的影響'],
+['T1','規格設計彈性','依照產品需求可調整不同工作負載下的效能或功耗，兼顧延遲、反應速度、能源效率、溫度控制等對產品使用體驗的影響。例如：相同控制器與 NAND Flash 組合下，可依照客戶需求提供不同韌體，支援效能優先或能源優先等不同解決方案'],
 ['T2','相容性與互通性','與不同 Host、OS、平台、NAND、DRAM 及相關硬體環境保持良好相容性的能力'],
-['T3','客製化與擴充能力','支援不同 NAND 世代、容量、產品定位、DRAM/DRAM-less 或客戶差異化需求之彈性，例如：資料安全與資安防護能力（Security）、GenAI 推論用']]},
+['T3','客製化與擴充能力','支援不同 NAND 世代、容量、產品定位、DRAM/DRAM-less 或客戶差異化需求之彈性（例如：資料安全與資安防護能力 Security、GenAI 推論用）']]},
 {k:'S',name:'服務 Service',def:'供應商在產品導入、技術問題處理與售後服務上提供的支援',subs:[
-['S1','客戶支援、導入服務','產品導入過程中，持續提供產品功能更新，以及協助量產前後的能力包含故障換件'],
+['S1','客戶支援、導入服務','產品導入過程中，持續提供產品功能更新，以及協助量產過程的能力'],
 ['S2','硬體、韌體技術支持與問題解決','面對客戶技術問題時，能快速進行分析、釐清問題及收斂並改善功能與修正問題的能力'],
 ['S3','產品售後服務','提供客戶品質報告、測試工具、技術文件、認證與量產導入後故障換件等支援能力']]}];
 const MATS=[{id:'M0',chip:'構面',title:'第四部分　構面成對比較（第 1–10 題）',desc:'請就「消費端 SSD 產品的關鍵價值」，比較下列五項構面的相對重要性。',items:CONS.map(c=>c.name),defs:[]}]
